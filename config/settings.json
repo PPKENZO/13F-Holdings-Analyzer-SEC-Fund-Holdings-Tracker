@@ -1,0 +1,20 @@
+{
+  "fund_reports_folder": "reports/fund_reports",
+  "analysis_output_folder": "reports/institutional_analysis",
+  "step_by_step": false,
+  "browser": "edge",
+  "wait_seconds": 15,
+  "date_range": "1y",
+  "top_n": 25,
+  "chinese_font": "SimHei",
+  "sec_search_url": "https://www.sec.gov/edgar/search/",
+  "m7_patterns": {
+    "Apple": ["APPLE"],
+    "Microsoft": ["MICROSOFT"],
+    "Alphabet": ["ALPHABET", "GOOGLE", "GOOGL"],
+    "Amazon": ["AMAZON"],
+    "Meta": ["META PLATFORMS", "META ", "FACEBOOK"],
+    "Nvidia": ["NVIDIA"],
+    "Tesla": ["TESLA"]
+  }
+}

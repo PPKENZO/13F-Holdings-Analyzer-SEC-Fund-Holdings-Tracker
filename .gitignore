@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Local runtime output
+reports/
+*.xlsx
+*.png
+
+# Local-only overrides
+config/settings.local.json
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

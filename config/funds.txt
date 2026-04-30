@@ -1,0 +1,108 @@
+# One fund per line. Empty lines and lines starting with # are ignored.
+Baillie Gifford
+TCI Fund Management
+WCM Investment Management
+Coatue Management
+Viking Global Investors
+Tiger Global Management
+Newlands
+Fundsmith LLP
+ARK Investment Management
+Pershing Square Capital
+Baker Bros. Advisors
+Lone Pine Capital
+Akre Capital Management
+Madison Investments
+Third Point LLC
+Rubric Capital Management
+D1 Capital Partners
+Whale Rock Capital
+Horizon Kinetics
+Baron Partners Fund
+Altimeter Capital
+Maverick Capital
+Appaloosa Management
+PointState Capital LP
+Deerfield Management
+Kensico Capital
+OAKTREE CAPITAL MANAGEMENT LP
+Steadfast Capital
+AltaRock Partners
+Baupost Group
+Dragoneer Investment Group
+Candlestick Capital Management LP
+Lindsell Train Ltd
+Duquesne Family Office
+Contour Asset Management LLC (CIK 0001510669)
+Spruce House Investment
+Anomaly Capital
+Giverny Capital
+Ghisallo Capital
+Greenlight Capital
+Pacific Heights Asset
+Castle Hook Partners
+Discovery Capital Management
+No Street Capital
+Alta Park Capital, LP (CIK 0001621855)
+Dorsey Asset Management
+Steadview Capital
+Light Street Capital
+Greenstone Partners
+Augustine Asset Management
+3G Capital
+Gator Capital Management
+Science & Technology Partners, L.P.
+Metavasi Capital
+Miller Value Partners
+Matrix Capital Management
+ABRAMS CAPITAL MANAGEMENT, L.P.
+AKO Capital
+Brave Warrior Advisors, LLC (CIK 0001553733)
+Cantillon Capital Management
+CAS Investment Partners
+Causeway Capital Management
+Davis Wealth Advisors, LLC (CIK 0002104502)
+Egerton Capital
+Fairfax Financial Holdings
+FAIRHOLME CAPITAL MANAGEMENT LLC (CIK 0001056831)
+FPA Crescent Fund
+GARDNER RUSSO & QUINN LLC (CIK 0000860643)
+Greenhaven Associates
+Icahn Capital
+JENSEN INVESTMENT MANAGEMENT INC (CIK 0001106129)
+MAIRS & POWER INC (CIK 0001070134)
+Oakmark Select Fund
+Omega Advisors
+Patient Capital Management
+Polen Capital
+Sequoia Fund
+Sound Shore Fund
+Trian Fund Management
+Valley Forge Capital
+ValueAct Capital
+Wedgewood Partners
+Yacktman Asset Management
+ALTA FOX CAPITAL MANAGEMENT, LLC (CIK 0001858353)
+Andvari Associates
+Aoris Investment Management
+Bireme Capital
+Broyhill Asset Management
+Cedar Creek Partners
+Conifer
+Emeth Value Capital
+Engaged Capital
+Ensemble Capital
+Fairlight Capital
+FPA Queens Road
+Greenhaven Road Capital
+Greenlea Lane Capital
+GreenWood Investors
+Jackson Peak Capital
+Longleaf Partners
+Maran Capital Management
+Praetorian Capital
+SaltLight Capital Management
+Third Avenue Management
+Triple Frond Partners
+Upslope Capital Management
+White Falcon Capital Management
